@@ -1,5 +1,3 @@
-# Distributed_Digital_Transactions_CA2
-
 # UrbanMove Taxi — Distributed Digital Transactions (CA2)
 
 **Student Number:** 2026810  
@@ -20,16 +18,17 @@
 ```text
 Distributed_Digital_Transactions_CA2/
 ├── Contracts/
-│   └── UrbanMoveTaxi.sol       # Solidity smart contract implementing ride-hailing logic
+│   └── UrbanMoveTaxi.sol           # Solidity smart contract implementing ride-hailing logic
 ├── Scripts/
-│   ├── abi.json                # Compiled contract Application Binary Interface (ABI)
-│   ├── interact.py             # Python (web3.py) script to verify contract state on Ganache
-│   └── run.sh                  # Automated shell execution script
+│   ├── abi.json                    # Compiled contract Application Binary Interface (ABI)
+│   ├── interact.py                 # Python (web3.py) script to verify contract state on Ganache
+│   └── run.sh                      # Automated shell execution script
 ├── Screenshots/
-│   ├── 01_compilation.png      # Remix IDE compilation evidence
-│   ├── 02_deployment.png       # Contract deployment via MetaMask to Ganache
-│   ├── 03_ride_lifecycle.png   # End-to-end ride state transitions in Remix
-│   ├── 04_ganache_transactions.png # Ganache block & transaction ledger verification
-│   ├── 05_python_interaction.png   # Terminal output from interact.py / run.sh
-│   └── 06_github_repo.png      # Final GitHub repository structure
-└── README.md                   # Project documentation and setup guide
+│   ├── SCT 1.png                   # Remix IDE compilation evidence
+│   ├── SCT 2.png                   # Contract deployment via MetaMask to Ganache
+│   ├── SCT 3.png                   # End-to-end ride lifecycle state transitions in Remix
+│   ├── SCT 4.png                   # Ganache block & transaction ledger verification (Part 1)
+│   ├── SCT 5.png                   # Ganache block & transaction ledger verification (Part 2)
+│   ├── SCT 6.png                   # VS Code terminal output from Python/web3.py interaction
+│   └── SCT 7.png                   # Final GitHub repository structure
+└── README.md                       # Project documentation and setup guide
